@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio profesional de Renzo Zegarra: habilidades, experiencia, biografía y proyectos destacados.">
+    <meta name="author" content="Renzo Zegarra">
+    <title>Portafolio Profesional - Renzo Zegarra</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            background-color: #9bff58;
+            color: #333333;
+        }
+        header, nav, main, section, article, footer {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+        header {
+            background: #0ea800;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            background: #126e00;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        section {
+            background: white;
+            margin-top: 20px;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        img {
+            max-width: 50%;
+            height: auto;
+            border-radius: 5px;
+        }
+        /* Estilo para secciones con imagen y texto lado a lado */
+        .contenido-flex {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px;
+        }
+        .contenido-flex img {
+            flex: 1 1 300px;
+        }
+        .contenido-flex div {
+            flex: 1 1 300px;
+        }
+        /* Imagen al lado derecho */
+        .imagen-derecha {
+            flex-direction: row-reverse;
+        }
+        /* Estilo cartel de "Se Busca" */
+        .cartel-se-busca {
+            border: 3px solid #000;
+            background-color: #fff8dc;
+            padding: 10px;
+            text-align: center;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Renzo Zegarra</h1>
+        <p>Desarrollador de Software | Ingeniero de Sistemas</p>
+    </header>
+
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="#biografia">Biografía</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#experiencia">Experiencia</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="https://github.com/RenzoZegarra/Laboratorio01_DesarrolloDeAplicaciones_RenzoZegarra" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Biografía-->
+        <section id="biografia" aria-labelledby="titulo-biografia">
+            <h2 id="titulo-biografia">Biografía</h2>
+            <div class="contenido-flex imagen-derecha">
+                <div>
+                    <p>Soy un desarrollador apasionado por la tecnología, con experiencia en programación, bases de datos y creación de soluciones innovadoras.</p>
+                    <p>Me desenvuelvo muy bien en el ámbito del desarrollo de software, me encantan hacer proyectos de forma individual para probar mis capacidades.</p>
+                    <p>Dichos proyectos los puede encontrar en mi repositorio de github que se encuentra en la quinta sección de esta página.</p>
+                </div>
+                <div class="cartel-se-busca">
+                    <p>SE BUSCA</p>
+                    <img src="biografia.jpeg" alt="Foto tipo retrato para biografía estilo cartel de se busca sobre mi persona">
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="habilidades" aria-labelledby="titulo-habilidades">
+            <h2 id="titulo-habilidades">Habilidades</h2>
+            <ul>
+                <li>Desarrollo web (HTML, CSS, JavaScript)</li>
+                <li>Programación en Java, Python y C++</li>
+                <li>Bases de datos SQL y NoSQL</li>
+            </ul>
+        </section>
+
+        <!-- Experiencia -->
+        <section id="experiencia" aria-labelledby="titulo-experiencia">
+            <h2 id="titulo-experiencia">Experiencia Laboral</h2>
+            <article>
+                <h3>Desarrollador Web en Empresa X</h3>
+                <p>Responsable del desarrollo de aplicaciones web responsivas, optimización de rendimiento y mejoras de accesibilidad.</p>
+            </article>
+            <article>
+                <h3>Ingeniero de Sistemas en Empresa Y</h3>
+                <p>Gestión de proyectos de software y desarrollo de herramientas internas para automatización de procesos.</p>
+            </article>
+        </section>
+
+        <!-- Proyectos intercalando imágenes -->
+        <section id="proyectos" aria-labelledby="titulo-proyectos">
+            <h2 id="titulo-proyectos">Proyectos Destacados</h2>
+            <article class="contenido-flex">
+                <div>
+                    <h3>Gestor de Tareas</h3>
+                    <p>Aplicación web para gestionar tareas con recordatorios y etiquetas personalizadas.</p>
+                </div>
+                <img src="proyecto1.webp" alt="Captura del gestor de tareas desarrollado">
+            </article>
+
+            <article class="contenido-flex imagen-derecha">
+                <div>
+                    <h3>Simulador Físico</h3>
+                    <p>Programa interactivo que simula experimentos de física en tiempo real.</p>
+                </div>
+                <img src="proyecto2.png" alt="Captura del simulador físico en funcionamiento">
+            </article>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" aria-labelledby="titulo-contacto">
+            <h2 id="titulo-contacto">Contacto</h2>
+            <p>Puedes enviarme un correo a <a href="mailto:renzo@example.com">rz.renzoleonelzegarra@gmail.com</a> o encontrarme en <a href="https://www.linkedin.com/in/renzozegarra/">LinkedIn</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Renzo Zegarra</p>
+    </footer>
+</body>
+</html>
